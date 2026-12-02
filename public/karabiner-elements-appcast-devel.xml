@@ -7,7 +7,7 @@
     <language>en</language>
 
     <item>
-      <title>Version 17.0.2</title>
+      <title>Version 17.0.3</title>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<!DOCTYPE html>
 <body>
@@ -19,8 +19,12 @@ img {
   max-width: 100%;
 }
 </style>
-<h2>About v17.0.2 Update</h2>
+<h2>About v17.0.3 Update</h2>
 <ul>
+<li>✨ New Features
+<ul>
+<li>Added Russian (ru) translations. (Thanks to @Snowman833)</li>
+</ul></li>
 <li>⚡️ Improvements
 <ul>
 <li>Unified the event remapping pipeline to improve edge cases involving chained remaps, modifier handling, and device disconnections.</li>
@@ -37,12 +41,12 @@ img {
 </html>
 ]]>
       </description>
-      <pubDate>Wed, 02 Dec 2026 09:29:01 -0000</pubDate>
-      <enclosure url="https://github.com/pqrs-org/Karabiner-Elements/releases/download/beta/Karabiner-Elements-17.0.2.dmg"
+      <pubDate>Wed, 02 Dec 2026 13:46:47 -0000</pubDate>
+      <enclosure url="https://github.com/pqrs-org/Karabiner-Elements/releases/download/beta/Karabiner-Elements-17.0.3.dmg"
                  type="application/octet-stream"
-                 sparkle:version="17.0.2"
+                 sparkle:version="17.0.3"
                  sparkle:installationType="package"
-                 sparkle:edSignature="TSFLNtK9SBn2wUzi2f5+tlVXugNHY8cz6odCRnClBcbOthPO23PWgvEAMDlXTao2n6rv0Mv8mCuIo1kX4cvdBQ==" length="37104654"
+                 sparkle:edSignature="Tdwzwtj7aH6DduTYtCYlYndtDCuB+Rx8vcX25hw60tM6vOSoadiXuLu5H5uamvvoMhlXCPU+S4MkGvOoSu91CA==" length="37132506"
       />
       <sparkle:fullReleaseNotesLink>https://karabiner-elements.pqrs.org/docs/releasenotes/</sparkle:fullReleaseNotesLink>
     </item>

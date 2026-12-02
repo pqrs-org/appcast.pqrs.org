@@ -1,3 +1,5 @@
+- ✨ New Features
+    - Added Russian (ru) translations. (Thanks to @Snowman833)
 - ⚡️ Improvements
     - Unified the event remapping pipeline to improve edge cases involving chained remaps, modifier handling, and device disconnections.
 - 📝 Notes
