@@ -1,5 +1,0 @@
-{
-    "files.exclude": {
-        "appcast-updater/binaries/": true
-    }
-}
