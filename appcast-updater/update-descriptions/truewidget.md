@@ -1,7 +1,4 @@
-- 📅 Release date
-    - Jan 18, 2026
 - ✨ New Features
-    - Added an extra feature: Automatic volume unmounting.
-- ⚡️ Improvements
-    - Updated the menu icons.
-    - AsyncAlgorithms Framework has been updated.
+    - Added Dock badge display under Settings → Extra. It shows the app icon, name, and badge text next to the widget.
+- 🐛 Bug Fixes
+    - Fixed blank initial values in numeric settings fields.

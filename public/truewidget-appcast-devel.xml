@@ -7,7 +7,7 @@
     <language>en</language>
 
     <item>
-      <title>Version 2.6.0</title>
+      <title>Version 2.6.2</title>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<!DOCTYPE html>
 <body>
@@ -19,23 +19,15 @@ img {
   max-width: 100%;
 }
 </style>
-<h2>About v2.6.0 Update</h2>
+<h2>About v2.6.2 Update</h2>
 <ul>
-<li>📅 Release date
-
-<ul>
-<li>Jan 18, 2026</li>
-</ul></li>
 <li>✨ New Features
-
 <ul>
-<li>Added an extra feature: Automatic volume unmounting.</li>
+<li>Added Dock badge display under Settings → Extra. It shows the app icon, name, and badge text next to the widget.</li>
 </ul></li>
-<li>⚡️ Improvements
-
+<li>🐛 Bug Fixes
 <ul>
-<li>Updated the menu icons.</li>
-<li>AsyncAlgorithms Framework has been updated.</li>
+<li>Fixed blank initial values in numeric settings fields.</li>
 </ul></li>
 </ul>
 <p>
@@ -45,11 +37,11 @@ img {
 </html>
 ]]>
       </description>
-      <pubDate>Sun, 18 Jan 2026 00:30:12 -0000</pubDate>
-      <enclosure url="https://github.com/pqrs-org/TrueWidget/releases/download/v2.6.0/TrueWidget-2.6.0.dmg"
+      <pubDate>Thu, 31 Dec 2026 06:32:37 -0000</pubDate>
+      <enclosure url="https://github.com/pqrs-org/TrueWidget/releases/download/beta/TrueWidget-2.6.2.dmg"
                  type="application/octet-stream"
-                 sparkle:version="2.6.0"
-                 sparkle:edSignature="m1WosO4I4AXVmZ1zv+tN1yCye1w+G9JtAUJsqNBxydg2CSguP5OGmAUNZSPKRfXuAFZPh9VTDq0GgrTT3T09AA==" length="5832589"
+                 sparkle:version="2.6.2"
+                 sparkle:edSignature="Wnhu3lGFivTbx/DNgWHdRogvb+UnVJmukS042cy2wXr/+eWvRWog4I5FrJAGEi7QIBU0CX0ZrDyb9kgwJlWuBg==" length="4829017"
       />
       <sparkle:fullReleaseNotesLink>https://truewidget.pqrs.org/docs/releasenotes/</sparkle:fullReleaseNotesLink>
     </item>
