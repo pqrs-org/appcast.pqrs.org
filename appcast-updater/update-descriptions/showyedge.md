@@ -1,4 +1,3 @@
-- 📅 Release date
-    - Jul 8, 2026
-- ✨ New Features
-    - Added a text pill indicator. (Thanks to @nClear)
+- ⚡️ Improvements
+    - Updated the disk image with clearer instructions for dragging ShowyEdge to Applications.
+    - Migrated to Xcode's native project format and removed the XcodeGen and create-dmg build dependencies.
