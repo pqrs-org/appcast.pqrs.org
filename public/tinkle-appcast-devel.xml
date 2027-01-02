@@ -7,7 +7,7 @@
     <language>en</language>
 
     <item>
-      <title>Version 3.1.0</title>
+      <title>Version 3.1.1</title>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<!DOCTYPE html>
 <body>
@@ -19,31 +19,11 @@ img {
   max-width: 100%;
 }
 </style>
-<h2>About v3.1.0 Update</h2>
+<h2>About v3.1.1 Update</h2>
 <ul>
-<li>📅 Release date
-
-<ul>
-<li>Dec 31, 2025</li>
-</ul></li>
-<li>💥 Breaking changes
-
-<ul>
-<li>macOS 11 and macOS 12 are no longer supported.</li>
-</ul></li>
-<li>✨ New Features
-
-<ul>
-<li>Show the recent apps in the menu.</li>
-</ul></li>
 <li>⚡️ Improvements
-
 <ul>
-<li>Updated the app icon.</li>
-<li>Added support for Liquid Glass.</li>
-<li>Migrated to the SwiftUI life cycle.</li>
-<li>Migrated to Swift 6.</li>
-<li>Sparkle Framework has been updated.</li>
+<li>Improved window switch detection by using cpp-osx-accessibility.</li>
 </ul></li>
 </ul>
 <p>
@@ -53,11 +33,11 @@ img {
 </html>
 ]]>
       </description>
-      <pubDate>Wed, 31 Dec 2025 02:07:25 -0000</pubDate>
-      <enclosure url="https://github.com/pqrs-org/Tinkle/releases/download/v3.1.0/Tinkle-3.1.0.dmg"
+      <pubDate>Sat, 02 Jan 2027 01:15:11 -0000</pubDate>
+      <enclosure url="https://github.com/pqrs-org/Tinkle/releases/download/beta/Tinkle-3.1.1.dmg"
                  type="application/octet-stream"
-                 sparkle:version="3.1.0"
-                 sparkle:edSignature="DhhSBm963OmIU7XSMhzzVQ6ts17d/aAnz5HDF8NIbVM1vlWo8QU5L4RyqX7zQIce1Prq5Ps7qqNBHpYRhDJECQ==" length="3713584"
+                 sparkle:version="3.1.1"
+                 sparkle:edSignature="odqjJaZ6j1vygqGi4NFyN9+f/Vj7RnVXcXcr1ETq0rtRlPJYezXH5OYYiq5ztk9QTLN8Egvb4Q98ShAyCbisDA==" length="2413203"
       />
       <sparkle:fullReleaseNotesLink>https://tinkle.pqrs.org/docs/releasenotes/</sparkle:fullReleaseNotesLink>
     </item>
