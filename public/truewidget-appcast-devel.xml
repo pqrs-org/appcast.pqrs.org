@@ -7,7 +7,7 @@
     <language>en</language>
 
     <item>
-      <title>Version 2.6.2</title>
+      <title>Version 2.6.4</title>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<!DOCTYPE html>
 <body>
@@ -19,7 +19,7 @@ img {
   max-width: 100%;
 }
 </style>
-<h2>About v2.6.2 Update</h2>
+<h2>About v2.6.4 Update</h2>
 <ul>
 <li>✨ New Features
 <ul>
@@ -37,11 +37,11 @@ img {
 </html>
 ]]>
       </description>
-      <pubDate>Thu, 31 Dec 2026 06:32:37 -0000</pubDate>
-      <enclosure url="https://github.com/pqrs-org/TrueWidget/releases/download/beta/TrueWidget-2.6.2.dmg"
+      <pubDate>Sat, 02 Jan 2027 06:44:51 -0000</pubDate>
+      <enclosure url="https://github.com/pqrs-org/TrueWidget/releases/download/beta/TrueWidget-2.6.4.dmg"
                  type="application/octet-stream"
-                 sparkle:version="2.6.2"
-                 sparkle:edSignature="Wnhu3lGFivTbx/DNgWHdRogvb+UnVJmukS042cy2wXr/+eWvRWog4I5FrJAGEi7QIBU0CX0ZrDyb9kgwJlWuBg==" length="4829017"
+                 sparkle:version="2.6.4"
+                 sparkle:edSignature="BiaAbPkhyYLzNFhBXNdUEWGO65F5Y21IodBOdmdc1UAwtgHHL44N/Xvy+qqoWZW2pyjHPNAd9r/k7XDvtNqICg==" length="4881241"
       />
       <sparkle:fullReleaseNotesLink>https://truewidget.pqrs.org/docs/releasenotes/</sparkle:fullReleaseNotesLink>
     </item>
